@@ -279,7 +279,7 @@ const AUDIENCE_CARDS = [
     friction:
       "“Realtors post gorgeous photos at low prices as bait, demand 30–50% upfront for fake numbers, or fake landlords try to sublease flats they don't even legally own.”",
     solution:
-      "100% free scam audit before you pay a single tenge. We screen Krisha links, verify the owner's eGov title, and guide you away from predatory middlemen.",
+      "A scam audit at 0 ₸ — you pay nothing until the landlord says yes. We screen Krisha links, verify the owner's eGov title, and guide you away from predatory middlemen.",
     icon: ShieldCheck,
   },
 ];
@@ -1129,11 +1129,11 @@ export default function LandingSection() {
                 <button
                   onClick={() => {
                     setIsMobileMenuOpen(false);
-                    openVoucherModal("mobile_menu", "Request a Voucher — Free to Start");
+                    openVoucherModal("mobile_menu", "Request a Voucher");
                   }}
                   className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-[#B5472B] py-3 text-xs font-semibold text-white cursor-pointer"
                 >
-                  <span>Request a Voucher — Free to Start</span>
+                  <span>Request a Voucher</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
 
@@ -1209,10 +1209,10 @@ export default function LandingSection() {
               <div className="mt-8 space-y-3">
                 <div className="flex flex-wrap items-center gap-4">
                   <button
-                    onClick={() => openVoucherModal("hero", "Get Your Free Local Voucher")}
+                    onClick={() => openVoucherModal("hero", "Get Your Local Voucher")}
                     className="group relative inline-flex items-center gap-3 rounded-full border border-white/20 bg-[#B5472B] px-7 py-4 text-xs sm:text-sm font-semibold text-white shadow-[0_12px_35px_-5px_rgba(181,71,43,0.7)] transition-all duration-300 hover:bg-[#8F3620] hover:scale-[1.02] active:scale-[0.98] cursor-pointer"
                   >
-                    <span>Get Your Free Local Voucher</span>
+                    <span>Get Your Local Voucher</span>
                     <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
                   </button>
 
@@ -1648,10 +1648,10 @@ export default function LandingSection() {
 
           <div className="space-y-3">
             <button
-              onClick={() => openVoucherModal("cta_repeat", "Get Your Free Local Voucher Now")}
+              onClick={() => openVoucherModal("cta_repeat", "Get Your Local Voucher Now")}
               className="group inline-flex items-center gap-3 rounded-full bg-[#B5472B] px-8 py-4 text-sm font-semibold text-white shadow-[0_15px_40px_-5px_rgba(181,71,43,0.8)] hover:bg-[#8F3620] hover:scale-[1.03] transition-all cursor-pointer"
             >
-              <span>Get Your Free Local Voucher Now</span>
+              <span>Get Your Local Voucher Now</span>
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </button>
             <p className="text-[11px] font-mono-tag text-zinc-400">
@@ -1770,8 +1770,8 @@ export default function LandingSection() {
             </div>
             <ul className="space-y-2 text-zinc-300">
               <li>
-                <button onClick={() => openVoucherModal("footer", "Request Free Voucher")} className="hover:text-white transition-colors cursor-pointer">
-                  Request Free Voucher
+                <button onClick={() => openVoucherModal("footer", "Request a Voucher")} className="hover:text-white transition-colors cursor-pointer">
+                  Request a Voucher
                 </button>
               </li>
               <li>
