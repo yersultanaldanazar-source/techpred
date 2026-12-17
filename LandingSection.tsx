@@ -402,7 +402,7 @@ const CORE_FEATURES = [
     objection: "“Brokers charged 15,000–50,000 ₸ upfront for fake landlord lists that were disconnected.”",
     featureTitle: "0 ₸ Commission & Direct Owner Access",
     featureDesc:
-      "Built as a civic community initiative, not a commission-hungry agency. We connect you directly with legitimate property owners. Zero tenge charged to tenants or landlords, always.",
+      "Built as a civic community initiative, not a commission-hungry agency. We connect you directly with legitimate property owners. Nothing is charged upfront and no commission is ever taken — a flat 5,000 ₸ is due only after the landlord agrees to rent to you.",
     metric: "0 ₸ broker fee, always",
     icon: ShieldCheck,
     tag: "OBJECTION: BROKER PREDATION",
@@ -506,9 +506,9 @@ const FAQS = [
       "An established local peer coordinator calls the landlord. We introduce ourselves, present your background (employment, academic enrollment, or family profile), confirm your character, and request a private viewing slot. Hearing a calm, established local voice dissolves landlord anxiety and breaks the 'automatic refusal' habit.",
   },
   {
-    question: "Why is Local Guarantor 100% free? How do you make money?",
+    question: "What does it cost, and when do I pay? How do you make money?",
     answer:
-      "Our pilot is completely free because we believe Almaty's rental market is broken by predatory broker fees and distrust. Developed by Team SUA as a civic tech entrepreneurship initiative at Narxoz University, we never charge students, couples, or relocators a single tenge.",
+      "Searching, screening, the viewing and the 42-second landlord call all cost 0 ₸. You pay only after success: once the landlord agrees to rent to you, a flat 5,000 ₸ is due — no commission, no percentage of rent, nothing charged to the landlord, and nothing at all if we do not get you the apartment. Local Guarantor is a civic tech initiative by Team SUA at Narxoz University, so we earn only when the housing actually works out.",
   },
   {
     question: "How do you protect me from surprise visits or sudden rent hikes?",
@@ -1129,11 +1129,11 @@ export default function LandingSection() {
                 <button
                   onClick={() => {
                     setIsMobileMenuOpen(false);
-                    openVoucherModal("mobile_menu", "Request a Voucher — 100% Free");
+                    openVoucherModal("mobile_menu", "Request a Voucher — Free to Start");
                   }}
                   className="mt-2 flex items-center justify-center gap-2 rounded-xl bg-[#B5472B] py-3 text-xs font-semibold text-white cursor-pointer"
                 >
-                  <span>Request a Voucher — 100% Free</span>
+                  <span>Request a Voucher — Free to Start</span>
                   <ArrowRight className="h-3.5 w-3.5" />
                 </button>
 
@@ -1202,7 +1202,7 @@ export default function LandingSection() {
 
               {/* 2/ SUBTITLE (Specific explanation of how we create value) */}
               <p className="mt-5 max-w-xl text-sm sm:text-base leading-relaxed text-zinc-300">
-                Whether you're moving from another city (Shymkent, Semey, Atyrau, abroad), searching as a couple, a family, or a student: we verify your Krisha.kz listing, check official eGov title deeds, place a credible 42-second call to the landlord on your behalf, and secure private viewings. 0 ₸ broker fee, 0 ₸ commission.
+                Whether you're moving from another city (Shymkent, Semey, Atyrau, abroad), searching as a couple, a family, or a student: we verify your Krisha.kz listing, check official eGov title deeds, place a credible 42-second call to the landlord on your behalf, and secure private viewings. 0 ₸ upfront and no broker commission — a flat 5,000 ₸ is due only after the landlord says yes.
               </p>
 
               {/* 5/ CTA (Call to Value + Objection Handler) */}
@@ -1228,7 +1228,7 @@ export default function LandingSection() {
                 {/* Objection Handle Line */}
                 <p className="flex items-center gap-2 text-[11px] font-mono-tag text-zinc-400">
                   <CheckCircle2 className="h-3.5 w-3.5 text-emerald-400 shrink-0" />
-                  <span>100% Free • No Kaspi wire • For students, couples &amp; relocators • Zero broker cuts</span>
+                  <span>Free until the landlord says yes • 5,000 ₸ only after success • No Kaspi wire • Zero broker cuts</span>
                 </p>
               </div>
 
@@ -1291,7 +1291,7 @@ export default function LandingSection() {
                 0 ₸
               </div>
               <p className="mt-0.5 text-[11px] leading-snug text-zinc-300">
-                Commission or hidden fees: volunteer civic initiative, zero broker deduction
+                Upfront cost or broker cut — 5,000 ₸ is due only after the landlord says yes
               </p>
             </div>
 
@@ -1630,7 +1630,7 @@ export default function LandingSection() {
           <div className="my-10 grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl mx-auto text-left text-xs font-mono-tag">
             <div className="flex items-center gap-2.5 rounded-xl border border-white/10 bg-black/40 p-3">
               <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0" />
-              <span>0 ₸ commission — zero broker fees, always</span>
+              <span>0 ₸ upfront — 5,000 ₸ only after the landlord says yes</span>
             </div>
             <div className="flex items-center gap-2.5 rounded-xl border border-white/10 bg-black/40 p-3">
               <CheckCircle2 className="h-4 w-4 text-emerald-400 shrink-0" />
@@ -1655,7 +1655,7 @@ export default function LandingSection() {
               <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-1" />
             </button>
             <p className="text-[11px] font-mono-tag text-zinc-400">
-              ⚡ 100% Free Pilot • No credit card • No Kaspi wire • For students, couples, and all Almaty renters
+              ⚡ Free until the landlord says yes • 5,000 ₸ only after success • No credit card • No Kaspi wire
             </p>
           </div>
         </div>
@@ -1813,7 +1813,7 @@ export default function LandingSection() {
               <li>Almaty, Kazakhstan</li>
               <li>Team SUA (Claudio, Yersultan, Yerkezhan)</li>
               <li>
-                <span className="text-[10px] text-zinc-500">100% Free Public Pilot</span>
+                <span className="text-[10px] text-zinc-500">Free to start • 5,000 ₸ only after success</span>
               </li>
             </ul>
           </div>
@@ -2065,7 +2065,7 @@ export default function LandingSection() {
                       ) : (
                         <>
                           <Send className="h-4 w-4" />
-                          <span>Send Request for Voucher — 100% Free</span>
+                          <span>Send Request for Voucher — 0 ₸ to start</span>
                         </>
                       )}
                     </button>
