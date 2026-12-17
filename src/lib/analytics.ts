@@ -378,11 +378,11 @@ export interface ClickMapData {
 const DEFAULT_CLICKMAP_SEED: ClickMapData = {
   totalClicks: 42,
   topElements: [
-    { id: "hero-cta", label: "Get Your Free Local Voucher (Hero)", section: "Hero", count: 18 },
+    { id: "hero-cta", label: "Get Your Local Voucher (Hero)", section: "Hero", count: 18 },
     { id: "persona-remote", label: "Tab: Remote Out-of-Towners", section: "Interactive Mockup", count: 8 },
     { id: "header-cta", label: "Get a Voucher (Header)", section: "Header", count: 6 },
     { id: "faq-q1", label: "FAQ: How does 42-sec phone call work?", section: "FAQ", count: 5 },
-    { id: "repeat-cta", label: "Get Free Voucher Now (2nd CTA)", section: "Below-the-fold CTA", count: 3 },
+    { id: "repeat-cta", label: "Get Your Local Voucher Now (2nd CTA)", section: "Below-the-fold CTA", count: 3 },
     { id: "admin-pill", label: "Admin CRM & Analytics Pill", section: "Footer", count: 2 },
   ],
   bySection: {
